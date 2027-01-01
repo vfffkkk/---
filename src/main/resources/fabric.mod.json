@@ -4,7 +4,9 @@
   "version": "${version}",
   "name": "Ornate Blocks",
   "description": "Декоративные кружевные, жаккардовые, лесные, животные и витражные блоки.",
-  "authors": ["vfffkkk"],
+  "authors": [
+    "vfffkkk"
+  ],
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
@@ -20,5 +22,6 @@
     "minecraft": "~1.20.1",
     "java": ">=17",
     "fabric-api": "*"
-  }
+  },
+  "icon": "assets/ornateblocks/icon.png"
 }
