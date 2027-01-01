@@ -77,7 +77,7 @@ for pos, idx in enumerate(kept):
     cy2 = rng.randint(0, ch - csz2)
     comp_rot = comp_src.rotate(rng.choice([0, 90, 180, 270]))
 
-    use_stripes = (pos % 8 == 1)
+    use_stripes = (pos in (5, 38, 74, 112, 150))
     render_block_set(comp_rot, (cx2, cy2, cx2 + csz2, cy2 + csz2), pal, f"style_{idx:03d}_frieze", calm=(use_stripes or pos % 3 == 0), stripe=use_stripes)
 
     if pos % 30 == 0 or pos == len(kept) - 1:
