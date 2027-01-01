@@ -5,8 +5,13 @@
         "model": "ornateblocks:block/style_429_tile"
       },
       {
-        "model": "ornateblocks:block/style_429_tile",
-        "y": 180
+        "model": "ornateblocks:block/style_429_tile_hu"
+      },
+      {
+        "model": "ornateblocks:block/style_429_tile_hv"
+      },
+      {
+        "model": "ornateblocks:block/style_429_tile_huv"
       }
     ]
   }

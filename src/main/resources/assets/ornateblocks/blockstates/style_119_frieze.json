@@ -5,8 +5,13 @@
         "model": "ornateblocks:block/style_119_frieze"
       },
       {
-        "model": "ornateblocks:block/style_119_frieze",
-        "y": 180
+        "model": "ornateblocks:block/style_119_frieze_hu"
+      },
+      {
+        "model": "ornateblocks:block/style_119_frieze_hv"
+      },
+      {
+        "model": "ornateblocks:block/style_119_frieze_huv"
       }
     ]
   }
