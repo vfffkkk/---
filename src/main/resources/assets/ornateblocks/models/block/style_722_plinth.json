@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "ornateblocks:block/style_722_plinth"
-  }
-}
