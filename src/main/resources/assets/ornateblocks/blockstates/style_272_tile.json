@@ -1,7 +1,13 @@
 {
   "variants": {
-    "": {
-      "model": "ornateblocks:block/style_272_tile"
-    }
+    "": [
+      {
+        "model": "ornateblocks:block/style_272_tile"
+      },
+      {
+        "model": "ornateblocks:block/style_272_tile",
+        "y": 180
+      }
+    ]
   }
 }

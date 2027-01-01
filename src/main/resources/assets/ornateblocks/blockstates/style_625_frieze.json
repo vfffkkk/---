@@ -1,7 +1,13 @@
 {
   "variants": {
-    "": {
-      "model": "ornateblocks:block/style_625_frieze"
-    }
+    "": [
+      {
+        "model": "ornateblocks:block/style_625_frieze"
+      },
+      {
+        "model": "ornateblocks:block/style_625_frieze",
+        "y": 180
+      }
+    ]
   }
 }
