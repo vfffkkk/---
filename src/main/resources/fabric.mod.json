@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "ornateblocks",
+  "version": "${version}",
+  "name": "Ornate Blocks",
+  "description": "Декоративные кружевные, жаккардовые, лесные, животные и витражные блоки.",
+  "authors": ["vfffkkk"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.ornateblocks.OrnateBlocksMod"
+    ],
+    "client": [
+      "com.ornateblocks.OrnateBlocksClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
